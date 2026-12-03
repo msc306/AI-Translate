@@ -23,7 +23,9 @@ config.json
 # Editors and Claude Code
 .vscode/
 .idea/
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 
 # Icons for platforms this Windows app does not target
 src-tauri/icons/android/
